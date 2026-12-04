@@ -10,6 +10,18 @@ answers, previous-year questions (PYQ) marked – for both the Total Recall app 
   bank; **Competitive exams** → https://totalrecallofficial.com); `/college/` shows the app's own B.Sc page,
   so the questions look the same as in the app. Each subject loads from `public/college/data/<subject>.json`.
 
+## Pages for Google (added 4 Dec 2026)
+
+Plain static HTML, so search engines can read them without running the app:
+
+- `/book/` – the Total Recall book: title, author, ISBN 978-93-344-7490-9, price, contents, how to order,
+  with Book + Product structured data. `public/book/share.png` is the link-preview image (replace it with a
+  photo of the real cover, same name and 1200×630 size, when one is available).
+- `/guides/` – study guides: `best-books-nursing-officer-exams/`, `image-based-questions-nursing-exams/`.
+  Shared styles in `public/assets/tr-site.css`.
+- `public/sitemap.xml` lists these pages; `robots.txt` points to it. Add each new page to the sitemap.
+- If the price, contents or contact details change, update `/book/` (text and the JSON-LD block in its head).
+
 ## Deployment (Cloudflare Workers Builds)
 
 Worker **https-github-com-totalrecall-app** → Settings → Builds: Git repository this repo,

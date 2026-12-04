@@ -4,7 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Total Recall · Nursing study for college and competitive exams</title>
-<meta name="description" content="Choose your path: B.Sc Nursing semester-wise college question bank, or Total Recall competitive-exam preparation for NORCET, DMER/DHS and other nursing exams.">
+<meta name="description" content="B.Sc Nursing semester-wise question bank, Total Recall exam preparation for NORCET, DMER/DHS and other nursing exams, and the Total Recall nursing book.">
+<link rel="canonical" href="https://college.totalrecallofficial.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Total Recall">
+<meta property="og:title" content="Total Recall · Nursing study for college and competitive exams">
+<meta property="og:url" content="https://college.totalrecallofficial.com/">
+<meta property="og:image" content="https://college.totalrecallofficial.com/book/share.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,13 +19,15 @@
 :root {
   --paper: #f3f6f8; --card: #ffffff; --ink: #13233a; --muted: #586a7f; --line: #d6dfe8;
   --college: #0b6f6c; --college-soft: #dff0ef; --comp: #8a1c3b; --comp-soft: #f7e5eb;
+  --book: #8a640d; --book-soft: #f7efd9;
   --font-display: "Fraunces", Georgia, "Times New Roman", serif;
   --font-body: "Atkinson Hyperlegible", "Segoe UI", Roboto, system-ui, sans-serif;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root { --paper: #0b131c; --card: #121e2b; --ink: #e4ebf3; --muted: #95a6b9; --line: #23364a;
-    --college: #48c1bc; --college-soft: #12302f; --comp: #ea8aa3; --comp-soft: #3a1a25; color-scheme: dark; }
+    --college: #48c1bc; --college-soft: #12302f; --comp: #ea8aa3; --comp-soft: #3a1a25;
+    --book: #e2bb58; --book-soft: #2c2512; color-scheme: dark; }
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
@@ -38,6 +46,9 @@ a.path:hover { border-color: var(--tone); }
 a.path:focus-visible { outline: 3px solid var(--tone); outline-offset: 3px; }
 .college { --tone: var(--college); --soft: var(--college-soft); }
 .comp { --tone: var(--comp); --soft: var(--comp-soft); }
+.book { --tone: var(--book); --soft: var(--book-soft); }
+@media (min-width: 680px) { .paths .book { grid-column: 1 / -1; } }
+footer a { color: inherit; font-weight: 700; margin-right: 12px; }
 .who { align-self: flex-start; background: var(--soft); color: var(--tone); font-weight: 700; font-size: 0.8rem; border-radius: 999px; padding: 3px 10px; }
 .path h2 { font-family: var(--font-display); font-weight: 600; font-size: 1.35rem; line-height: 1.2; margin: 0; }
 .path p { margin: 0; color: var(--muted); }
@@ -83,9 +94,20 @@ footer { color: var(--muted); font-size: 0.8rem; padding: 0 0 26px; }
       <span class="stat">Opens the Total Recall app</span>
       <span class="go">Open competitive content</span>
     </a>
+    <a class="path book" href="/book/">
+      <span class="who">The book</span>
+      <h2>Total Recall: One Stop Solution for All Nursing Competitive Exams</h2>
+      <p>Two A4 volumes, nearly 2,000 pages, by Kiran S. M. (Patil), nursing tutor.</p>
+      <ul>
+        <li>Theory, MCQs and image-based questions together</li>
+        <li>For NORCET, DMER/DHS, RRB, ESIC and state staff-nurse exams</li>
+      </ul>
+      <span class="stat">₹1,999 · ISBN 978-93-344-7490-9</span>
+      <span class="go">See the book</span>
+    </a>
   </div>
 </main>
-<footer class="wrap">Total Recall · nursing study for college and competitive exams</footer>
+<footer class="wrap"><p><a href="/book/">The Total Recall book</a><a href="/guides/">Study guides</a></p>Total Recall · nursing study for college and competitive exams</footer>
 <script>
 fetch("/college/data/index.json", { cache: "no-cache" }).then((r) => r.ok ? r.json() : null).then((ix) => {
   if (!ix) return;
