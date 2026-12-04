@@ -104,10 +104,21 @@
         "availability": "https://schema.org/InStock",
         "itemCondition": "https://schema.org/NewCondition",
         "seller": { "@type": "Organization", "name": "Total Recall Official", "email": "recalltotal493@gmail.com", "telephone": "+91-9604929702" },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "INR" },
+          "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "IN" },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 1, "unitCode": "DAY" },
+            "transitTime": { "@type": "QuantitativeValue", "minValue": 3, "maxValue": 4, "unitCode": "DAY" }
+          }
+        },
         "hasMerchantReturnPolicy": {
           "@type": "MerchantReturnPolicy",
           "applicableCountry": "IN",
-          "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+          "merchantReturnLink": "https://college.totalrecallofficial.com/refund-policy/"
         }
       }
     }
@@ -215,7 +226,7 @@
 
   <section id="order" aria-labelledby="order-h">
     <h2 id="order-h">How to order</h2>
-    <p>Sold by <strong>Total Recall</strong> (Kiran S. M. (Patil)), Nagpur. Delivery across India usually takes 3 to 5 days. Please read the <a href="/shipping-policy/">shipping</a> and <a href="/refund-policy/">refund</a> policies before you order.</p>
+    <p>Sold by <strong>Total Recall</strong> (Kiran S. M. (Patil)), Nagpur. Free delivery across India, usually within 3 to 5 days. Please read the <a href="/shipping-policy/">shipping</a> and <a href="/refund-policy/">refund</a> policies before you order.</p>
     <div class="order">
       <div class="card">
         <h3>Total Recall website</h3>
